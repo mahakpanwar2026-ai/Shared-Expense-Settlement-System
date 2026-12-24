@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "description": "Groceries",
+        "amount": 1000.0,
+        "paid_by": "A",
+        "participants": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "date": "2026-12-25"
+    },
+    {
+        "id": 2,
+        "description": "Food",
+        "amount": 500.0,
+        "paid_by": "B",
+        "participants": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "date": "2026-12-25"
+    },
+    {
+        "id": 3,
+        "description": "Transport",
+        "amount": 300.0,
+        "paid_by": "C",
+        "participants": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "date": "2026-12-25"
+    }
+]
